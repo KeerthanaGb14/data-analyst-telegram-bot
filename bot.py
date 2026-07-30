@@ -253,20 +253,16 @@ def tg(method, **params):
 
 
 def handle_update(upd):
+    print("UPDATE RECEIVED:", upd)
+
     msg = upd.get("message") or upd.get("edited_message")
     if not msg:
         return
+
+    print("MESSAGE:", msg)
+
     text = msg.get("text") or msg.get("caption") or ""
     chat_id = msg["chat"]["id"]
-    if not text:
-        return
-    try:
-        reply = solve(chat_id, text)
-    except Exception:
-        log_event(event="agent_crash", chat_id=chat_id, error=traceback.format_exc())
-        reply = json.dumps({"answer": "internal error", "log_url": LOG_URL})
-    tg("sendMessage", chat_id=chat_id, text=reply)
-
 
 def poll_loop():
     log_event(event="startup", base_url=BASE_URL, model=MODEL)

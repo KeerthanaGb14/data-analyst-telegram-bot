@@ -12,3 +12,16 @@
 {"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:47:44.884603+00:00"}
 {"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:48:45.306798+00:00"}
 {"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:49:58.044841+00:00"}
+{"event": "question", "chat_id": 5078029366, "text": "/start", "ts": "2026-07-30T15:15:42.254056+00:00"}
+{"event": "llm_error", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:15:42.383167+00:00"}
+{"event": "llm_error_final", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:15:44.466885+00:00"}
+{"event": "answer", "chat_id": 5078029366, "reply": "{\"answer\": \"unable to determine\", \"log_url\": \"https://YOUR-RENDER-URL.onrender.com/run.jsonl\"}", "ts": "2026-07-30T15:15:44.472254+00:00"}
+{"event": "question", "chat_id": 5078029366, "text": "hello", "ts": "2026-07-30T15:15:45.413369+00:00"}
+{"event": "llm_error", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:15:45.481565+00:00"}
+{"event": "llm_error_final", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:15:47.571671+00:00"}
+{"event": "answer", "chat_id": 5078029366, "reply": "{\"answer\": \"unable to determine\", \"log_url\": \"https://YOUR-RENDER-URL.onrender.com/run.jsonl\"}", "ts": "2026-07-30T15:15:47.575628+00:00"}
+{"event": "question", "chat_id": 5078029366, "text": "What is 2 + 2?", "ts": "2026-07-30T15:17:05.126776+00:00"}
+{"event": "llm_error", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:17:05.259549+00:00"}
+{"event": "llm_error_final", "chat_id": 5078029366, "error": "401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions", "ts": "2026-07-30T15:17:07.501210+00:00"}
+{"event": "answer", "chat_id": 5078029366, "reply": "{\"answer\": \"unable to determine\", \"log_url\": \"https://YOUR-RENDER-URL.onrender.com/run.jsonl\"}", "ts": "2026-07-30T15:17:07.506743+00:00"}
+{"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T15:19:54.095326+00:00"}
