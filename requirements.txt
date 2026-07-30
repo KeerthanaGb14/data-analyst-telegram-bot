@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+openai
+pandas
+numpy
+beautifulsoup4
+lxml
+openpyxl

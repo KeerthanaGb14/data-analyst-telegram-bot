@@ -1,0 +1,14 @@
+{"event": "log_created", "ts": "2026-07-30T14:31:00.838159+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:31:00.839426+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:32:14.552469+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:33:35.532822+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:37:09.970162+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:37:25.328817+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:38:58.207155+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:40:59.839507+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:41:24.882215+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:43:49.866331+00:00"}
+{"event": "startup", "base_url": "http://localhost:8000", "model": "gpt-4o-mini", "ts": "2026-07-30T14:47:14.994542+00:00"}
+{"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:47:44.884603+00:00"}
+{"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:48:45.306798+00:00"}
+{"event": "startup", "base_url": "https://YOUR-RENDER-URL.onrender.com", "model": "openai/gpt-oss-20b:free", "ts": "2026-07-30T14:49:58.044841+00:00"}
